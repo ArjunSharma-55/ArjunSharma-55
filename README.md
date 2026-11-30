@@ -15,7 +15,43 @@
 - ⚡ **Fun fact:** I love tech, and tech loves me!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=800&color=58A6FF&center=true&vCenter=true&width=900&lines=Building+ideas+into+real+projects.;Turning+ideas+into+code%2C+and+code+into+impact.+%E2%9A%A1;Exploring+Web+Development%2C+AI+%26+Cybersecurity.;Dream+in+ideas.+Build+with+code.+Innovate+with+AI.+%F0%9F%9A%80;Think.+Code.+Create.+Evolve.;From+curiosity+to+creativity%2C+one+project+at+a+time.+%F0%9F%92%BB;Code.+Create.+Innovate.+Repeat.+%E2%9A%A1" alt="Animated developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=800&color=FF6B00&center=true&vCenter=true&width=900&lines=Building+ideas+into+real+projects.;Turning+ideas+into+code+and+code+into+impact.;Exploring+Web+Development%2C+AI+%26+Cybersecurity.;Think.+Code.+Create.+Evolve." alt="Animated developer introduction" />
+</p>
+
+---
+
+# 🌌 MY DIGITAL SPACE
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111318,50:FF6B00,100:111318&height=8&section=header" width="100%" />
+</p>
+
+<h2 align="center">🚀 ARJUN SHARMA — 3D INTERACTIVE PORTFOLIO</h2>
+
+<p align="center">
+  <b>Not just a portfolio. An interactive digital experience.</b>
+</p>
+
+<p align="center">
+  A dedicated space showcasing my identity, development journey, creative experiments, and projects through an immersive 3D experience.
+</p>
+
+<p align="center">
+  <a href="https://arjunsharma-55.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/🌐_EXPLORE_MY_PORTFOLIO-FF6B00?style=for-the-badge&logoColor=white" alt="Explore Portfolio"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/ArjunSharma-55/portfolio">
+    <img src="https://img.shields.io/badge/💻_PORTFOLIO_SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Source Code"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Explore my world. Discover my work. Experience my creativity.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111318,50:FF6B00,100:111318&height=8&section=footer" width="100%" />
 </p>
 
 ---
@@ -117,7 +153,6 @@
       </a>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <h3>🎨 UI/UX Vault Pro</h3>
@@ -144,7 +179,6 @@
       </a>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <h3>⚡ ProfileForge</h3>
@@ -179,10 +213,6 @@
   </a>
 </p>
 
-<p align="center">
-  <i>Explore the live demos, check out the source code, and follow my journey! 🚀</i>
-</p>
-
 ---
 
 ## 🎯 Currently Learning
@@ -202,30 +232,19 @@ I'm interested in open-source contributions, web development, and projects that 
 - 💼 [LinkedIn](https://linkedin.com/in/arjun-sharma-4dd4955)
 - 💻 [GitHub](https://github.com/ArjunSharma-55)
 - 📧 [Email](mailto:sharmaarjun4955@gmail.com)
+- 🌌 [Explore My Portfolio](https://arjunsharma-55.github.io/portfolio/)
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img
-    width="49%"
-    src="https://github-stats-extended.vercel.app/api?username=ArjunSharma-55&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    alt="Arjun's GitHub Statistics"
-  />
-  <img
-    width="49%"
-    src="https://streak-stats.demolab.com/?user=ArjunSharma-55&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata"
-    alt="Arjun's GitHub Streak"
-  />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=ArjunSharma-55&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Arjun's GitHub Statistics"/>
+  <img width="49%" src="https://streak-stats.demolab.com/?user=ArjunSharma-55&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" alt="Arjun's GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img
-    width="45%"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArjunSharma-55&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Most Used Languages"
-  />
+  <img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArjunSharma-55&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 ---
