@@ -1,3 +1,11 @@
+ <p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B00,25:FF9E44,50:111318,75:FF6B00,100:FF9E44&height=220&section=header&text=ARJUN%20SHARMA&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=CODE%20%7C%20CREATE%20%7C%20INNOVATE&descSize=18&descAlignY=58&animation=twinkling" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2500&pause=700&color=FF9E44&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Universe;Developer+%7C+Creator+%7C+Innovator;Building+the+Future+with+Code" />
+</p>
+
 # 💫 Hi 👋, I'm Arjun Sharma
 
 > ⚡ Less talk. More commits. Bigger visions.
@@ -18,7 +26,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=2800&pause=800&color=FF6B00&center=true&vCenter=true&width=900&lines=Building+ideas+into+real+projects.;Turning+ideas+into+code+and+code+into+impact.;Exploring+Web+Development%2C+AI+%26+Cybersecurity.;Think.+Code.+Create.+Evolve." alt="Animated developer introduction" />
 </p>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 # 🌌 MY DIGITAL SPACE
 
@@ -54,7 +64,9 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:111318,50:FF6B00,100:111318&height=8&section=footer" width="100%" />
 </p>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 🌐 Connect With Me
 
@@ -76,7 +88,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 🐍 GitHub Contribution Snake
 
@@ -84,7 +98,9 @@
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 💻 Tech Stack
 
@@ -118,7 +134,9 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=matplotlib&logoColor=black)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 🚀 Featured Projects
 
@@ -213,7 +231,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 🎯 Currently Learning
 
@@ -223,7 +243,9 @@
 - 🔐 Exploring cybersecurity concepts
 - 🚀 Building practical, GitHub-ready projects
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 🤝 Let's Collaborate
 
@@ -234,7 +256,9 @@ I'm interested in open-source contributions, web development, and projects that 
 - 📧 [Email](mailto:sharmaarjun4955@gmail.com)
 - 🌌 [Explore My Portfolio](https://arjunsharma-55.github.io/portfolio/)
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 📊 GitHub Statistics
 
@@ -247,7 +271,9 @@ I'm interested in open-source contributions, web development, and projects that 
   <img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArjunSharma-55&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## ✍️ Random Dev Quote
 
@@ -255,7 +281,9 @@ I'm interested in open-source contributions, web development, and projects that 
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Developer Quote"/>
 </p>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 ## 👀 Profile Visitors
 
@@ -263,7 +291,9 @@ I'm interested in open-source contributions, web development, and projects that 
   <img src="https://komarev.com/ghpvc/?username=ArjunSharma-55&style=for-the-badge&color=blue" alt="Profile Visitors"/>
 </p>
 
----
+<p align="center">
+  <img width="85%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" />
+</p>
 
 <p align="center">
   <b>“Think. Code. Create. Evolve.” ⚡</b>
@@ -271,4 +301,8 @@ I'm interested in open-source contributions, web development, and projects that 
   Thanks for visiting my profile! 😊
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer wave"/>
+
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF9E44,25:FF6B00,50:111318,75:FF9E44,100:FF6B00&height=160&section=footer&animation=twinkling" />
+</p>
